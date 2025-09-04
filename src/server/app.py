@@ -109,7 +109,7 @@ async def _stream_graph_events(
     async for agent, mode, event_data in graph_instance.astream(
         workflow_input,
         config=workflow_config,
-        stream_mode=["messages", "values"],
+        stream_mode=["values", "messages"],
         subgraphs=True,
     ):
         if mode == "values":
