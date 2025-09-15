@@ -14,3 +14,9 @@ wheels/
 
 # Langgraph API
 .langgraph_api
+
+# Llama Datasets
+data
+
+# Llama Packs
+pack
